@@ -3,6 +3,7 @@
 
 **Integrantes:** - Carlos Andrés Castro Díaz  - 55222526
                  - Alex David Cuevas Abril - 55222530
+                 
 **Reto Asignado:** #1 - Predicción de Abandono de Clientes (Churn) Caso de uso: Telco Latam
 Una empresa de telecomunicaciones pierde el 27% de sus clientes cada año. El director
 comercial quiere intervenir ANTES de que un cliente cancele, ofreciendo descuentos o mejoras
@@ -32,7 +33,7 @@ El proyecto cumple con los entregables requeridos para la evaluación:
 Para garantizar la reproducibilidad y evitar problemas de dependencias locales o variables de entorno, se recomienda ejecutar este proyecto utilizando **Google Colab**.
 
 ### Paso 1: Configurar el Entorno
-1. Abra el archivo `notebook_churn_pipeline.ipynb` en Google Colab.
+1. Abra el archivo `DataSet1.ipynb` en Google Colab.
 2. Asegúrese de instalar la dependencia necesaria para la descarga directa del dataset ejecutando en la primera celda:
    pip install kagglehub
    
