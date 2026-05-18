@@ -5,6 +5,8 @@
                  - Alex David Cuevas Abril - 55222530
                  
 **Reto Asignado:** #1 - Predicción de Abandono de Clientes (Churn) Caso de uso: Telco Latam
+
+
 Una empresa de telecomunicaciones pierde el 27% de sus clientes cada año. El director
 comercial quiere intervenir ANTES de que un cliente cancele, ofreciendo descuentos o mejoras
 de plan a aquellos que están en riesgo de abandono.
